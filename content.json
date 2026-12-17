@@ -1,0 +1,738 @@
+{
+  "email": "hello@example.com",
+  "phone": "000 0000 0000",
+  "github": "https://github.com/your_username",
+  "wechatImage": "",
+  "zh": {
+    "name": "你的名字",
+    "city": "你的城市",
+    "tags": [
+      "标签一",
+      "标签二",
+      "标签三",
+      "标签四"
+    ],
+    "status": "你的当前状态",
+    "role": "你的职业 · 专业方向",
+    "motto": "用一句话介绍你自己，以及你最想做的事。",
+    "bio": "你好，我是［你的名字］，来自［你的城市］。我主要从事［专业方向］，平时喜欢［个人兴趣］。最近，我在尝试［正在做的事］。",
+    "contact": "欢迎就［合作方向］或［感兴趣的话题］与我联系。",
+    "principles": [
+      [
+        "我的起点",
+        "我从［一段经历］开始接触这个领域，最初吸引我的是［一个具体的问题］。"
+      ],
+      [
+        "我的工作方式",
+        "面对［常见的挑战］，我习惯先［第一步］，再通过［具体方法］验证想法。"
+      ],
+      [
+        "接下来的计划",
+        "我想深入了解［新的方向］，并尝试完成［一个小目标］。"
+      ]
+    ],
+    "skills": [
+      {
+        "name": "核心技能",
+        "short": "技能",
+        "items": [
+          "技能一",
+          "技能二",
+          "技能三"
+        ]
+      },
+      {
+        "name": "数据处理",
+        "short": "数据",
+        "items": [
+          "方法一",
+          "方法二",
+          "方法三"
+        ]
+      },
+      {
+        "name": "界面设计",
+        "short": "设计",
+        "items": [
+          "设计工具一",
+          "设计工具二",
+          "设计工具三"
+        ]
+      },
+      {
+        "name": "常用工具",
+        "short": "工具",
+        "items": [
+          "工具一",
+          "工具二",
+          "工具三"
+        ]
+      },
+      {
+        "name": "学习方向",
+        "short": "学习",
+        "items": [
+          "正在学习［主题］，计划用它完成［练习项目］。"
+        ]
+      }
+    ],
+    "historyLabels": [
+      "工作经历",
+      "实践经历",
+      "教育经历"
+    ],
+    "history": [
+      [
+        "20XX.XX 至今",
+        "你的职位",
+        "公司名称",
+        "负责［主要职责］，与［团队］一起完成［代表项目］。",
+        "在［具体任务］中，我负责［个人贡献］，最终取得［可验证的成果］。"
+      ],
+      [
+        "20XX.XX – 20XX.XX",
+        "你的实践角色",
+        "组织名称",
+        "参与［活动名称］，负责［具体工作］。",
+        "这次经历让我学会了［方法或技能］。"
+      ],
+      [
+        "20XX.XX – 20XX.XX",
+        "专业名称 · 学位",
+        "学校名称",
+        "主修［课程方向］，曾参与［校园项目或活动］。",
+        "毕业作品是［作品名称］，主要研究［课题］。"
+      ]
+    ],
+    "projects": [
+      {
+        "title": "项目一",
+        "slug": "project-01",
+        "year": "20XX",
+        "summary": "面向［目标用户］的［产品名称］，帮助他们在［使用场景］中完成［核心任务］。",
+        "tags": [
+          "技术一",
+          "技术二",
+          "技术三"
+        ],
+        "metric": "［你的角色］ · ［项目周期］ · ［主要成果］",
+        "repo": "https://github.com/your_username/project-01",
+        "sections": [
+          [
+            "项目背景",
+            "［目标用户］在［场景］中经常遇到［具体问题］。原来的做法需要［步骤］，其中最耗时的是［环节］。",
+            "这个项目的目标是［目标］。我负责［职责范围］，与［协作伙伴］一起明确了第一版的范围。"
+          ],
+          [
+            "设计过程",
+            "我把整个过程拆成［步骤一］、［步骤二］和［步骤三］。在最容易出错的环节，我尝试了［方案］。",
+            "经过［测试方式］，我们发现［观察结果］，于是调整了［细节］。"
+          ],
+          [
+            "项目成果",
+            "最终交付了［成果］。通过对比［调整前］和［调整后］，我们观察到了［具体变化］。",
+            "下一步，我想针对［尚未解决的问题］再做一次验证。"
+          ]
+        ]
+      },
+      {
+        "title": "项目二",
+        "slug": "project-02",
+        "year": "20XX",
+        "summary": "围绕［主题］开展的一次设计探索，尝试用［方法］改善［体验］。",
+        "tags": [
+          "技术一",
+          "技术二",
+          "技术三"
+        ],
+        "metric": "［负责范围］ · ［合作方式］ · ［交付物］",
+        "repo": "https://github.com/your_username/project-02",
+        "sections": [
+          [
+            "设计命题",
+            "项目源于［一次观察］。在［场景］下，［目标群体］需要［需求］，却常常受到［因素］限制。",
+            "我想通过［设计目标］改变这个过程，首先整理了［参考资料］。"
+          ],
+          [
+            "方案选择",
+            "第一个方向强调［特点一］，第二个方向更关注［特点二］。我用［样稿或原型］对比了它们在同一场景中的表现。",
+            "根据［反馈］，我保留了［设计细节］，并重新安排了［内容］。"
+          ],
+          [
+            "交付与复盘",
+            "最后的成果包括［成果一］和［成果二］，分别用于［具体场景］。",
+            "这次探索让我重新思考［一个问题］。如果继续迭代，我会从［改进方向］开始。"
+          ]
+        ]
+      },
+      {
+        "title": "项目三",
+        "slug": "project-03",
+        "year": "20XX",
+        "summary": "一个关于［研究方向］的实验，用［工具或材料］验证［想法］是否可行。",
+        "tags": [
+          "技术一",
+          "技术二",
+          "技术三"
+        ],
+        "metric": "［使用工具］ · ［实验周期］ · ［关键发现］",
+        "repo": "https://github.com/your_username/project-03",
+        "sections": [
+          [
+            "最初的想法",
+            "我想知道，当［条件］发生变化时，［对象］会有哪些不同。这个问题来自［灵感来源］。",
+            "为了把问题缩小到可验证的范围，我选择［样本］作为起点。"
+          ],
+          [
+            "实验记录",
+            "第一轮实验固定了［条件］，只调整［变量］。我记录了［观察内容］，并通过［方法］比较结果。",
+            "第二轮针对［异常现象］做了调整，发现［新线索］。"
+          ],
+          [
+            "观察与局限",
+            "在［适用范围］内，结果显示［主要结论］。受［限制因素］影响，仍有［待验证问题］。",
+            "后续计划补充［样本或测试］，看看结论是否依然成立。"
+          ]
+        ]
+      },
+      {
+        "title": "项目四",
+        "slug": "project-04",
+        "year": "20XX",
+        "summary": "一次围绕［共同目标］的团队合作，我负责［任务］，并与［合作伙伴］一起交付［成果］。",
+        "tags": [
+          "技术一",
+          "技术二",
+          "技术三"
+        ],
+        "metric": "［我的角色］ · ［制作周期］ · ［交付成果］",
+        "repo": "https://github.com/your_username/project-04",
+        "sections": [
+          [
+            "共同目标",
+            "项目开始时，团队遇到了［问题］。我们希望通过［方案］帮助［目标群体］。"
+          ],
+          [
+            "我的分工",
+            "我负责［职责］，和［协作伙伴］一起完善了［关键细节］。",
+            "在［阶段］，一次［反馈］让我们重新安排了［工作重点］。"
+          ],
+          [
+            "合作成果",
+            "我们交付了［成果］。其中，我最满意的地方是［细节］。"
+          ]
+        ]
+      },
+      {
+        "title": "项目五",
+        "slug": "project-05",
+        "year": "20XX",
+        "summary": "从［日常需求］出发，用［工具］完成的一件独立作品。",
+        "tags": [
+          "技术一",
+          "技术二",
+          "技术三"
+        ],
+        "metric": "［我的角色］ · ［制作周期］ · ［交付成果］",
+        "repo": "https://github.com/your_username/project-05",
+        "sections": [
+          [
+            "创作缘起",
+            "我希望给［日常场景］里的［问题］找到一个简单的解法，最初的想法来自［灵感］。"
+          ],
+          [
+            "制作与调整",
+            "我先用［工具］做出［样稿］，再根据［试用反馈］改进［细节］。",
+            "制作过程中最值得记录的尝试是［一次调整］。"
+          ],
+          [
+            "最终版本",
+            "这件作品现在可以［主要用途］，我还希望进一步探索［新方向］。"
+          ]
+        ]
+      }
+    ],
+    "books": [
+      {
+        "title": "文章一 · 项目手记",
+        "date": "20XX.XX",
+        "summary": "这篇文章记录［项目名称］从想法到第一版的过程。",
+        "sections": [
+          [
+            "从哪里开始",
+            "最初，我只想解决［具体问题］。在［场景］里，我发现［观察到的现象］，于是记下了第一个想法。"
+          ],
+          [
+            "第一次尝试",
+            "我用［工具］做了一个粗略的版本。试用时，［使用者］在［步骤］停了下来，这让我重新考虑［一个决定］。"
+          ],
+          [
+            "留下的经验",
+            "改动［具体细节］之后，［现象］发生了变化。下一次遇到类似的问题，我会先验证［关键假设］。"
+          ]
+        ]
+      },
+      {
+        "title": "文章二 · 学习笔记",
+        "date": "20XX.XX",
+        "summary": "我最近在学习［主题］。这里整理了一个曾经困扰我的问题。",
+        "sections": [
+          [
+            "一个疑问",
+            "刚接触［概念］时，我以为它意味着［最初的理解］。直到遇到［反例］，我才发现其中的差别。"
+          ],
+          [
+            "动手验证",
+            "我准备了［材料］，先完成［步骤］，然后改变［条件］，观察两次结果的不同。"
+          ],
+          [
+            "我的理解",
+            "现在，我会用［自己的话］来解释这个概念。它适合［场景］，使用时还要注意［限制］。"
+          ]
+        ]
+      },
+      {
+        "title": "文章三 · 设计随想",
+        "date": "20XX.XX",
+        "summary": "从［日常场景］的一处细节，聊聊［设计主题］。",
+        "sections": [
+          [
+            "一个细节",
+            "我第一次注意到［对象］，是因为［缘由］。在当时的情境里，这个细节影响了［具体行为］。"
+          ],
+          [
+            "另一种做法",
+            "我试着把［原来的安排］改成［新安排］。两种方式各有取舍，最明显的差别是［观察结果］。"
+          ],
+          [
+            "回到日常",
+            "如果把这个思路带到［另一个场景］，我会保留［特点］，再调整［细节］。"
+          ]
+        ]
+      },
+      {
+        "title": "文章四 · 阶段回顾",
+        "date": "20XX.XX",
+        "summary": "回顾［一段时间］里完成的事情，以及尚未解开的疑问。",
+        "sections": [
+          [
+            "最初的计划",
+            "这一阶段我给自己设定了［目标］。开始时，最大的困难是［困难］。"
+          ],
+          [
+            "中途的变化",
+            "到了［时间节点］，［一件事］改变了原来的计划。我决定把时间投入到［新的重点］，因为［原因］。"
+          ],
+          [
+            "下一步",
+            "回头看，最有用的是［一条经验］。接下来，我打算先做［小任务］，再根据［反馈］调整计划。"
+          ]
+        ]
+      },
+      {
+        "title": "文章五 · 工具笔记",
+        "summary": "这次我用［工具］完成了［任务］。",
+        "date": "20XX.XX",
+        "sections": [
+          [
+            "选择工具",
+            "每次遇到［场景］，我都要重复［步骤］。我希望把时间留给［更重要的事］。"
+          ],
+          [
+            "使用过程",
+            "我试着先［操作］，再［操作］。最容易忽略的是［细节］。"
+          ],
+          [
+            "使用心得",
+            "如果你也在做［任务］，可以从［简单做法］开始。"
+          ]
+        ]
+      },
+      {
+        "title": "文章六 · 灵感收藏",
+        "summary": "最近让我停下来多看一会儿的，是［作品或事物］。",
+        "date": "20XX.XX",
+        "sections": [
+          [
+            "初见",
+            "我在［地点］看到［细节］，想起了［一段经历］。"
+          ],
+          [
+            "仔细观察",
+            "吸引我的地方是［特点］。换个角度看，它还藏着［发现］。"
+          ],
+          [
+            "下一次创作",
+            "我想把［方法］用到［练习］里，看看会带来什么变化。"
+          ]
+        ]
+      }
+    ]
+  },
+  "en": {
+    "name": "Your Name",
+    "city": "Your City",
+    "tags": [
+      "Tag 01",
+      "Tag 02",
+      "Tag 03",
+      "Tag 04"
+    ],
+    "status": "Your availability",
+    "role": "Your role · Your field",
+    "motto": "A few words about who you are and what you want to build.",
+    "bio": "Hello, I’m [your name], based in [your city]. I work in [your field] and enjoy [your interests]. Lately, I’ve been exploring [current project].",
+    "contact": "Get in touch about [a collaboration] or [a topic of interest].",
+    "principles": [
+      [
+        "How I started",
+        "[An experience] introduced me to this field. I wanted to understand [a specific problem]."
+      ],
+      [
+        "How I work",
+        "When I encounter [a recurring challenge], I start with [first step] and test my ideas with [method]."
+      ],
+      [
+        "What’s next",
+        "I want to explore [a new direction] and finish [a small goal]."
+      ]
+    ],
+    "skills": [
+      {
+        "name": "Core skills",
+        "short": "Skills",
+        "items": [
+          "Skill 01",
+          "Skill 02",
+          "Skill 03"
+        ]
+      },
+      {
+        "name": "Data",
+        "short": "Data",
+        "items": [
+          "Method 01",
+          "Method 02",
+          "Method 03"
+        ]
+      },
+      {
+        "name": "Design",
+        "short": "Design",
+        "items": [
+          "Design tool 01",
+          "Design tool 02",
+          "Design tool 03"
+        ]
+      },
+      {
+        "name": "Tools",
+        "short": "Tools",
+        "items": [
+          "Tool 01",
+          "Tool 02",
+          "Tool 03"
+        ]
+      },
+      {
+        "name": "Learning",
+        "short": "Study",
+        "items": [
+          "I’m studying [topic] and applying it to [practice project]."
+        ]
+      }
+    ],
+    "historyLabels": [
+      "Work",
+      "Practice",
+      "Education"
+    ],
+    "history": [
+      [
+        "20XX.XX – Present",
+        "Your role",
+        "Company name",
+        "I work on [responsibility] with [team] to deliver [project].",
+        "I contributed [specific work] and measured [outcome]."
+      ],
+      [
+        "20XX.XX – 20XX.XX",
+        "Your position",
+        "Organization name",
+        "I joined [initiative] and worked on [task].",
+        "This experience taught me [method or skill]."
+      ],
+      [
+        "20XX.XX – 20XX.XX",
+        "Field of study · Degree",
+        "School name",
+        "I studied [subjects] and took part in [activity].",
+        "My final project, [title], explored [research topic]."
+      ]
+    ],
+    "projects": [
+      {
+        "title": "Project One",
+        "slug": "project-01",
+        "year": "20XX",
+        "summary": "[Product name] helps [audience] complete [task] in [context].",
+        "tags": [
+          "Tool 01",
+          "Tool 02",
+          "Tool 03"
+        ],
+        "metric": "[Role] · [Timeline] · [Outcome]",
+        "repo": "https://github.com/your_username/project-01",
+        "sections": [
+          [
+            "The brief",
+            "[Audience] often ran into [problem] while [activity]. The original process involved [steps], with most of the time spent on [step].",
+            "We set out to [goal]. I was responsible for [scope] and worked with [collaborators] to define the first release."
+          ],
+          [
+            "Design process",
+            "I broke the task into [first step], [second step] and [third step]. I tried [approach] at the point where people most often got stuck.",
+            "During [test], we noticed [observation]. That led us to change [detail]."
+          ],
+          [
+            "Results",
+            "The team delivered [outcome]. Comparing [before] with [after] showed [specific change].",
+            "My next step would be to test [open question] with [audience]."
+          ]
+        ]
+      },
+      {
+        "title": "Project Two",
+        "slug": "project-02",
+        "year": "20XX",
+        "summary": "A design study exploring how [approach] could improve [experience] for [audience].",
+        "tags": [
+          "Tool 01",
+          "Tool 02",
+          "Tool 03"
+        ],
+        "metric": "[Scope] · [Team] · [Deliverable]",
+        "repo": "https://github.com/your_username/project-02",
+        "sections": [
+          [
+            "The question",
+            "The project began with [observation]. In [setting], [audience] needed [requirement] but kept running into [constraint].",
+            "I wanted to [goal], so I started by gathering [references]."
+          ],
+          [
+            "Choosing a direction",
+            "One direction focused on [quality A]. The other prioritized [quality B]. I built [prototype] to compare both in the same setting.",
+            "Based on [feedback], I kept [detail] and reworked [element]."
+          ],
+          [
+            "Delivery",
+            "The final work included [first deliverable] and [second deliverable], each designed for [use case].",
+            "This study changed how I think about [question]. I would explore [next idea] in a second version."
+          ]
+        ]
+      },
+      {
+        "title": "Project Three",
+        "slug": "project-03",
+        "year": "20XX",
+        "summary": "An experiment using [tool or material] to test an idea about [subject].",
+        "tags": [
+          "Tool 01",
+          "Tool 02",
+          "Tool 03"
+        ],
+        "metric": "[Tools] · [Duration] · [Finding]",
+        "repo": "https://github.com/your_username/project-03",
+        "sections": [
+          [
+            "The idea",
+            "How does [subject] change when [condition] varies? The question came from [source of inspiration].",
+            "To make this small enough to test, I started with [sample]."
+          ],
+          [
+            "Experiment log",
+            "In the first test I held [condition] constant and varied [input]. I recorded [observations] and compared them using [method].",
+            "A second test focused on [unexpected behavior] and revealed [clue]."
+          ],
+          [
+            "Findings",
+            "Within [scope], the results suggest [finding]. Because of [limitation], [question] remains open.",
+            "My next step would be to add [samples or tests] to see whether the finding holds."
+          ]
+        ]
+      },
+      {
+        "title": "Project Four",
+        "slug": "project-04",
+        "year": "20XX",
+        "summary": "A team effort to achieve [goal]. I worked with [partners] on [deliverable].",
+        "tags": [
+          "Tool 01",
+          "Tool 02",
+          "Tool 03"
+        ],
+        "metric": "[Role] · [Timeline] · [Deliverables]",
+        "repo": "https://github.com/your_username/project-04",
+        "sections": [
+          [
+            "Shared goal",
+            "Our team started with [challenge] and set out to help [audience] by [approach]."
+          ],
+          [
+            "My role",
+            "I worked with [collaborator] on [responsibility].",
+            "During [phase], [feedback] led us to revisit [priority]."
+          ],
+          [
+            "Outcome",
+            "We delivered [result]. The part I’m proudest of is [detail]."
+          ]
+        ]
+      },
+      {
+        "title": "Project Five",
+        "slug": "project-05",
+        "year": "20XX",
+        "summary": "An independent piece made with [tools] to meet [an everyday need].",
+        "tags": [
+          "Tool 01",
+          "Tool 02",
+          "Tool 03"
+        ],
+        "metric": "[Role] · [Timeline] · [Deliverables]",
+        "repo": "https://github.com/your_username/project-05",
+        "sections": [
+          [
+            "Inspiration",
+            "I wanted a simple way to address [problem] in [setting]. The idea came from [inspiration]."
+          ],
+          [
+            "Making the piece",
+            "I built [draft] with [tool] and made changes to [detail] after [feedback].",
+            "My most useful experiment involved [adjustment]."
+          ],
+          [
+            "Final version",
+            "The piece now supports [purpose]. I’d like to explore [direction] next."
+          ]
+        ]
+      }
+    ],
+    "books": [
+      {
+        "title": "Article 01 · Project log",
+        "date": "20XX.XX",
+        "summary": "How [project name] went from an idea to a first version.",
+        "sections": [
+          [
+            "Where it began",
+            "I wanted to solve [problem]. While [activity], I noticed [pattern] and wrote down my first idea."
+          ],
+          [
+            "First attempt",
+            "I made a rough version with [tool]. When [user] paused at [step], I reconsidered [decision]."
+          ],
+          [
+            "What I learned",
+            "After changing [detail], I noticed [result]. Next time I would test [assumption] first."
+          ]
+        ]
+      },
+      {
+        "title": "Article 02 · Study notes",
+        "date": "20XX.XX",
+        "summary": "While learning [subject], I kept coming back to one question.",
+        "sections": [
+          [
+            "The question",
+            "I thought [concept] meant [initial interpretation]. Then I came across [counterexample]."
+          ],
+          [
+            "A small test",
+            "I prepared [materials] and followed [steps]. I changed [condition] and compared the two results."
+          ],
+          [
+            "In my own words",
+            "I now explain the idea as [interpretation]. It helps with [use case], provided that [limitation]."
+          ]
+        ]
+      },
+      {
+        "title": "Article 03 · Design notes",
+        "date": "20XX.XX",
+        "summary": "A detail from [everyday setting] led me to think about [design topic].",
+        "sections": [
+          [
+            "A small detail",
+            "I first noticed [object] because [reason]. In that setting, it changed how people [action]."
+          ],
+          [
+            "Another approach",
+            "I replaced [original arrangement] with [new arrangement]. The clearest difference was [observation]."
+          ],
+          [
+            "Looking again",
+            "In [another context], I would keep [feature] and adapt [detail]."
+          ]
+        ]
+      },
+      {
+        "title": "Article 04 · Reflection",
+        "date": "20XX.XX",
+        "summary": "A look back at [period], what I finished and what remains open.",
+        "sections": [
+          [
+            "Original plan",
+            "I set out to [goal]. My biggest challenge was [difficulty]."
+          ],
+          [
+            "A change of course",
+            "At [milestone], [event] changed the plan. I chose to focus on [new priority] because [reason]."
+          ],
+          [
+            "Next steps",
+            "The most useful lesson was [insight]. I plan to start with [task] and adjust after [feedback]."
+          ]
+        ]
+      },
+      {
+        "title": "Article 05 · Tools",
+        "summary": "I used [tool] to complete [task].",
+        "date": "20XX.XX",
+        "sections": [
+          [
+            "Picking a tool",
+            "In [setting], I often had to repeat [steps]. I wanted more time for [priority]."
+          ],
+          [
+            "Trying it out",
+            "I started with [action], followed by [action]. The detail I nearly missed was [detail]."
+          ],
+          [
+            "What helped",
+            "For [task], I recommend starting with [approach]."
+          ]
+        ]
+      },
+      {
+        "title": "Article 06 · Inspiration",
+        "summary": "Recently, [work or object] made me pause for a closer look.",
+        "date": "20XX.XX",
+        "sections": [
+          [
+            "First impression",
+            "I saw [detail] at [place] and remembered [experience]."
+          ],
+          [
+            "A closer look",
+            "I was drawn to [quality]. A new angle revealed [discovery]."
+          ],
+          [
+            "My next piece",
+            "I plan to try [method] in [exercise] and see what happens."
+          ]
+        ]
+      }
+    ]
+  }
+}

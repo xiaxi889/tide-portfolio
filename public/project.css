@@ -1,0 +1,54 @@
+#project{overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-color:#687381 var(--paper);scrollbar-width:thin;touch-action:pan-y pinch-zoom;user-select:text;outline:none;z-index:3;background:var(--paper)}
+#project article{padding-top:var(--head)}
+.project-width{width:min(84%,1136px);margin:auto}
+.project-cover{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:clamp(285px,46dvh,540px);padding:52px 0 48px;border-bottom:1px solid var(--line);overflow:hidden}
+.project-cover img{position:absolute;z-index:-1;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 48%}
+.project-cover .project-width{margin:0 auto;text-shadow:0 2px 14px #11161e,0 1px 5px #181b20}
+.project-cover small,.project-chapter small,.project-summary>b{color:var(--accent)}
+.project-cover small{font-size:14px;font-weight:bold}
+.project-cover h1{font:600 54px/1.21 var(--sans);margin:13px 0 0;max-width:840px;text-wrap:balance;color:#fff;overflow-wrap:anywhere}
+.project-text{overflow-wrap:anywhere}
+.project-cover h1 span{white-space:nowrap}
+.project-summary>b{text-wrap:pretty}
+.project-summary,.project-chapter{display:grid;grid-template-columns:1fr 2.35fr;gap:16px 6%;padding:44px 0;border-bottom:1px solid var(--line)}
+.project-summary .stack{padding:0;align-content:start;align-items:start;grid-row:1/3}
+.project-summary .stack b{background:var(--surface);border:1px solid var(--line);color:var(--ink);font-size:13px;padding:5px 10px}
+.project-text p{font-size:17px;line-height:1.92;color:#cdd2db;margin:0 0 18px}
+.project-text p:last-child{margin-bottom:0}
+.project-text .project-summary p{font-size:20px;line-height:1.75;margin:0;color:var(--ink);grid-column:2}
+.project-summary>b{font-size:16px;font-weight:500}
+.project-chapter h2{margin:0;font:600 24px/1.3 var(--sans);display:flex;gap:16px;align-items:baseline}
+.project-chapter small{font-size:14px}
+.project-text footer{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:52px 0 72px}
+.project-back,.project-text footer a{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:500}
+.project-back:hover{color:var(--blue)}
+.project-text footer a{padding:12px 18px;background:var(--accent);color:#192125}
+.project-text footer a:hover{background:var(--ink)}
+.passage{transform-origin:left center;position:fixed;z-index:4;perspective:1200px;pointer-events:none}
+.passage .leaf{height:100%;overflow:hidden;backface-visibility:hidden;box-shadow:0 0 38px #a1e0ff80}
+#project.crossing{overflow:hidden;pointer-events:none;will-change:clip-path}
+.crossing .project-text,.crossing .project-cover .project-width{opacity:var(--reveal,0)}
+.rim{position:fixed;z-index:3;pointer-events:none;border:2px solid #c5eaff;box-shadow:0 0 32px #a4d5ffc2,0 0 84px #bbddff96,inset 0 0 70px #a4d5ff85;background:#c0deff38}
+@media(max-width:980px){
+ .project-cover h1{font-size:40px}.project-summary,.project-chapter{padding:35px 0;gap:20px 4%}.project-chapter h2{font-size:21px}
+ .project-text .project-summary p{font-size:18px}
+}
+@media(max-width:760px){
+ .project-width{width:calc(100% - 70px)}
+ .project-cover{min-height:clamp(235px,37dvh,360px);padding:48px 0 30px}
+ .project-cover h1{font-size:32px}.project-cover h1 span{display:block}.project-cover small{font-size:12px}
+ .project-summary,.project-chapter{display:flex;flex-direction:column;gap:16px;padding:28px 0}
+ .project-summary .stack{order:1}.project-text .project-summary p{font-size:17px}
+ .project-text p{font-size:16px;line-height:1.85}
+ .project-summary>b{font-size:14px}.project-summary .stack b{font-size:12px;padding:3px 6px}
+ .project-text footer{padding:32px 0 48px;flex-direction:column-reverse;gap:12px}
+ .project-back{font-size:14px;gap:6px}
+}
+@media(max-width:380px){
+ .project-cover h1{font-size:27px}
+ #bar .project-back{font-size:13px}.project-back svg{width:17px}
+ #bar:has(.project-back) .tool[data-do=edit]{font-size:0;gap:0}
+}
+@media(max-height:520px){
+ .project-cover{min-height:185px;padding:36px 0 22px}.project-cover h1{font-size:30px}
+}
